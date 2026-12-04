@@ -47,7 +47,7 @@ flowchart LR
 
 ### Measured Performance
 
-Tested on **`MacBookPro16,4`** (Intel Core Ultra 7 255HX, macOS 26 build `25G342`) → **`iPad17,1`** (`2420 × 1668` Sidecar display) during continuous `60 Hz` full-window dragging:
+Tested on **`MacBookPro16,4`** (Intel Core Ultra 7 255HX, macOS 26.7.3 build `25G342`) → **`iPad17,1`** (`2420 × 1668` Sidecar display) during continuous `60 Hz` full-window dragging:
 
 | Metric | Measured Result |
 | :--- | :--- |
@@ -153,7 +153,7 @@ flowchart LR
 
 ### 实测性能
 
-测试环境：**`MacBookPro16,4`**（Intel Core Ultra 7 255HX，macOS 26 `25G342`） → **`iPad17,1`**（`2420 × 1668` 随航副屏），60Hz 全屏高对比窗口连续拖动：
+测试环境：**`MacBookPro16,4`**（Intel Core Ultra 7 255HX，macOS 26.7.3 `25G342`） → **`iPad17,1`**（`2420 × 1668` 随航副屏），60Hz 全屏高对比窗口连续拖动：
 
 | 指标 | 实测结果 |
 | :--- | :--- |
