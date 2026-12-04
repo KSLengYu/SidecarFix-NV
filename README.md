@@ -41,7 +41,7 @@ On macOS with NVIDIA GPUs (`NVMTLDriver.bundle` + `NVAccel.kext`), Sidecar origi
 ## Install / Uninstall (安装与卸载)
 
 ```bash
-git clone https://github.com/<your-user>/SidecarFix-NV.git
+git clone https://github.com/KSLengYu/SidecarFix-NV.git
 cd SidecarFix-NV
 sudo ./install.sh
 ```
