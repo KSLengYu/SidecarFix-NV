@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Platform-macOS%20x86__64%20(AVX2)-blue" alt="Platform">
   <img src="https://img.shields.io/badge/Stream-HEVC%204%3A4%3A4%2060fps-brightgreen" alt="Stream">
   <img src="https://img.shields.io/badge/Type-User--Space%20Shim%20(Not%20a%20Kext)-orange" alt="Type">
-  <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-blue" alt="License">
 </p>
 
 <p align="center">
@@ -231,4 +231,4 @@ sysctl debug.nvaccel_pageoff_unlocked_wait
 ## Credits & License
 
 - Built on top of [NullMoth NVIDIA macOS Driver](https://github.com/nullmoth/nvidia-macos-driver) and [`mickys/nvenc`](https://github.com/mickys/nvenc).
-- Released under the [MIT License](LICENSE).
+- Released under the [Apache License 2.0](LICENSE) (Copyright 2026 LEENTTC (KSLengYu); see [NOTICE](NOTICE)).
