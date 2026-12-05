@@ -1,0 +1,26 @@
+name: "Feature Request / 功能建议"
+description: "Suggest an enhancement or new capability / 提出功能建议或改进思路"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Use Case / 问题场景与需求"
+      description: "What limitation or scenario does this address? / 想解决什么场景或痛点？"
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Proposed Solution / 期望方案"
+      description: "Describe how you would like it to work. / 描述你期望的工作方式或实现思路。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional Context / 补充信息"
+      description: "Logs, benchmarks, or references (optional). / 相关日志、测试数据或参考资料（可选）。"

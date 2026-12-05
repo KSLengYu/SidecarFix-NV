@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "GitHub Discussions (Q&A / Setup Help / 问答与讨论)"
+    url: https://github.com/KSLengYu/SidecarFix-NV/discussions
+    about: Ask usage questions, share setup tips, or discuss compatibility before opening an issue. / 使用咨询、配置排查或兼容讨论请先到讨论区。
+  - name: NullMoth NVIDIA Driver Issues
+    url: https://github.com/nullmoth/nvidia-macos-driver/issues
+    about: Report kernel/Metal driver bugs unrelated to SidecarFix-NV (mention if reproduced without SidecarFix-NV). / 上游内核或 Metal 驱动问题请反馈至 NullMoth 仓库。
+  - name: mickys/nvenc Issues
+    url: https://github.com/mickys/nvenc/issues
+    about: Report general NVENC VideoToolbox issues unrelated to the SidecarFix-NV shim. / 上游通用 NVENC 硬编问题请反馈至 mickys/nvenc 仓库。

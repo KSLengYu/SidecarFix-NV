@@ -1,0 +1,87 @@
+name: "Bug Report / 问题反馈"
+description: "Report a bug or crash in SidecarFix-NV / 反馈 SidecarFix-NV 使用中的异常、卡顿或崩溃"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. Please search existing [Issues](https://github.com/KSLengYu/SidecarFix-NV/issues) and [Discussions](https://github.com/KSLengYu/SidecarFix-NV/discussions) first.
+        感谢反馈！提交前请先确认已在 [Issues](https://github.com/KSLengYu/SidecarFix-NV/issues) 与 [Discussions](https://github.com/KSLengYu/SidecarFix-NV/discussions) 搜索过同类问题。
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment / 运行环境"
+      description: "Fill in your hardware, macOS, iPad, and driver versions. / 请填写硬件、系统及驱动版本。"
+      value: |
+        - macOS version & build (e.g. 26.7.3 / 25G342):
+        - SMBIOS (e.g. MacBookPro16,4):
+        - CPU (confirm AVX2 support):
+        - NVIDIA GPU (e.g. RTX 5070 Laptop):
+        - iPad model & iPadOS version:
+        - NullMoth driver version / commit:
+        - mickys/nvenc version / commit:
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: "Connection Type / 随航连接方式"
+      options:
+        - "USB Wired / 有线"
+        - "Wireless (AWDL / llw0) / 无线"
+        - "Both / 两者皆有"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: color_mode
+    attributes:
+      label: "Color Mode / 色彩与环境开关"
+      options:
+        - "Default 4:4:4 (444f)"
+        - "SIDECARFIX_MODE=420"
+        - "Other (specify below) / 其他（请在下方说明）"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description & Reproduction Steps / 问题描述与复现步骤"
+      description: "What happened vs what you expected? / 描述实际现象、预期表现以及如何复现。"
+      placeholder: |
+        1. Installed via `sudo ./install.sh`...
+        2. Connected Sidecar...
+        3. Observed black screen / stutter / disconnect...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Verification Logs / 验证日志"
+      description: |
+        Connect Sidecar and run the two commands below, then paste the output.
+        请在连接随航后运行以下命令并粘贴输出：
+      value: |
+        ```
+        # 1) log show --last 2m --style compact --predicate 'process == "avconferenced" AND eventMessage CONTAINS "SidecarFix-NV"'
+
+        # 2) sysctl debug.nvaccel_pageoff_unlocked_wait
+        ```
+      render: shell
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Checklist / 提交前确认"
+      options:
+        - label: "I verified `NVMTL_NVENCVT=1` is set in `/Library/GPUBundles/nvmtl/nvrm610.conf` / 已确认 `nvrm610.conf` 启用了 `NVMTL_NVENCVT=1`"
+          required: true
+        - label: "I tested on the latest `main` commit of SidecarFix-NV / 已使用最新 `main` 分支测试"
+          required: false

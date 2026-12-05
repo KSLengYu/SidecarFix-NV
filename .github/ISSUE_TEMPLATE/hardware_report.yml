@@ -1,0 +1,53 @@
+name: "Hardware Compatibility Report / 硬件兼容反馈"
+description: "Share your working (or partial) macOS + NVIDIA GPU + iPad test results / 分享你的显卡、系统与 iPad 实测兼容结果"
+title: "[Hardware]: "
+labels: ["hardware-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your setup and results to help build a hardware compatibility reference for other users.
+        欢迎分享你的配置与实测数据，帮助完善支持设备列表。
+
+  - type: textarea
+    id: specs
+    attributes:
+      label: "Hardware & OS Specs / 硬件与系统配置"
+      value: |
+        - macOS version & build:
+        - SMBIOS:
+        - CPU:
+        - NVIDIA GPU:
+        - iPad model & iPadOS version:
+        - NullMoth & mickys/nvenc versions:
+    validations:
+      required: true
+
+  - type: input
+    id: wireless_info
+    attributes:
+      label: "Connection & Wi-Fi Adapter / 连接方式与无线网卡"
+      description: "If tested wirelessly, specify your Wi-Fi card & driver (e.g. USB wired only, or MT7925 + WTLWireless). / 若测试了无线随航，请注明网卡与驱动。"
+      placeholder: "USB wired + Wireless (MT7925)"
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: "Overall Result / 实测结果"
+      options:
+        - "Working smoothly (~60 fps)"
+        - "Working with stutters / lower fps"
+        - "Connected but black/green screen"
+        - "Failed to connect"
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: "Measured Performance & Notes / 性能数据与补充说明"
+      description: "Share any observed `VCPEnc` / `VCPDec` fps, `VRTCP Jitter`, resolution (`444f` vs `420`), or workarounds needed. / 可补充帧率、抖动或注意事项。"
+      placeholder: |
+        - Resolution & format: 2420x1668 444f
+        - Enc_fps / Dec_fps:
+        - Notes:
