@@ -231,4 +231,4 @@ sysctl debug.nvaccel_pageoff_unlocked_wait
 ## Credits & License
 
 - Built on top of [NullMoth NVIDIA macOS Driver](https://github.com/nullmoth/nvidia-macos-driver) and [`mickys/nvenc`](https://github.com/mickys/nvenc).
-- Released under the [Apache License 2.0](LICENSE) (Copyright 2026 LEENTTC (KSLengYu); see [NOTICE](NOTICE)).
+- Released under the [Apache License 2.0](LICENSE) (Copyright 2026 KSLengYu; see [NOTICE](NOTICE)).
